@@ -9,10 +9,10 @@ const Shop = () => {
 
   // Images for the slideshow "video" effect
   const heroImages = [
-    '/src/assets/images/ai_bandhani_red.png',
-    '/src/assets/images/ai_jacquard_gold.png',
-    '/src/assets/images/ai_deeptex_floral.png',
-    '/src/assets/images/ai_embroidered_green.png',
+    '/images/ai_bandhani_red.png',
+    '/images/ai_jacquard_gold.png',
+    '/images/ai_deeptex_floral.png',
+    '/images/ai_embroidered_green.png',
   ];
 
   const [currentImage, setCurrentImage] = useState(0);
