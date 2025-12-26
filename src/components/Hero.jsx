@@ -50,7 +50,7 @@ const Hero = () => {
           align-items: center;
           justify-content: flex-start;
           overflow: hidden;
-          background-image: url('/src/assets/images/hero_bg.png');
+          background-image: url('/images/hero_bg.png');
           background-size: cover;
           background-position: center;
         }

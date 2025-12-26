@@ -5,10 +5,10 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Star, ShieldCheck, Truck } from 'lucide-react';
 
 const categories = [
-  { id: 1, name: 'Bandhani Cotton', color: '#8E443D', image: '/src/assets/images/ai_bandhani_red.png' },
-  { id: 2, name: 'Jacquard Suits', color: '#C5A059', image: '/src/assets/images/ai_jacquard_gold.png' },
-  { id: 3, name: 'Deeptex Prints', color: '#2C3E50', image: '/src/assets/images/ai_deeptex_floral.png' },
-  { id: 4, name: 'Embroidered', color: '#27AE60', image: '/src/assets/images/ai_embroidered_green.png' },
+  { id: 1, name: 'Bandhani Cotton', color: '#8E443D', image: '/images/ai_bandhani_red.png' },
+  { id: 2, name: 'Jacquard Suits', color: '#C5A059', image: '/images/ai_jacquard_gold.png' },
+  { id: 3, name: 'Deeptex Prints', color: '#2C3E50', image: '/images/ai_deeptex_floral.png' },
+  { id: 4, name: 'Embroidered', color: '#27AE60', image: '/images/ai_embroidered_green.png' },
 ];
 
 const features = [
@@ -103,7 +103,7 @@ const Home = () => {
             >
               <div className="absolute inset-0 border-2 border-gold transform translate-x-4 translate-y-4 rounded-sm"></div>
               <img
-                src="/src/assets/images/ai_black_jacquard.png"
+                src="/images/ai_black_jacquard.png"
                 alt="Sana Fabrics Premium Collection"
                 className="about-home-img relative z-10 rounded-sm shadow-2xl"
               />

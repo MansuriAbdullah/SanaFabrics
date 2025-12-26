@@ -5,10 +5,10 @@ import { Award, Users, TrendingUp } from 'lucide-react';
 const About = () => {
   // Images for the slideshow "video" effect
   const heroImages = [
-    '/src/assets/images/story_tradition.png',
-    '/src/assets/images/story_craft.png',
-    '/src/assets/images/story_texture.png',
-    '/src/assets/images/ai_turquoise_print.png',
+    '/images/story_tradition.png',
+    '/images/story_craft.png',
+    '/images/story_texture.png',
+    '/images/ai_turquoise_print.png',
   ];
 
   const [currentImage, setCurrentImage] = React.useState(0);
@@ -98,13 +98,13 @@ const About = () => {
           <div className="about-visuals">
             <div className="img-stack">
               <motion.img
-                src="/src/assets/images/story_craft.png"
+                src="/images/story_craft.png"
                 alt="Handloom Craft"
                 className="stack-img img-1"
                 whileHover={{ scale: 1.02 }}
               />
               <motion.img
-                src="/src/assets/images/story_tradition.png"
+                src="/images/story_tradition.png"
                 alt="Colorful Tradition"
                 className="stack-img img-2"
                 initial={{ y: 20, opacity: 0 }}
@@ -148,7 +148,7 @@ const About = () => {
         <div className="founder-section">
           <div className="founder-card glass">
             <div className="founder-img-wrapper">
-              <img src="/src/assets/images/owner.jpg" alt="Abdullah Mansuri" className="founder-img" />
+              <img src="/images/owner.jpg" alt="Abdullah Mansuri" className="founder-img" />
               <div className="founder-circle"></div>
             </div>
             <div className="founder-info">

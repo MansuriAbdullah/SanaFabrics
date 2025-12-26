@@ -26,7 +26,7 @@ const Navbar = () => {
     <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
       <div className="container navbar-content">
         <Link to="/" className="logo">
-          <img src="/src/assets/images/logo_placeholder.png" alt="Sana Fabrics" className="logo-img" onError={(e) => { e.target.style.display = 'none'; e.target.nextSibling.style.display = 'block' }} />
+          <img src="/images/logo.png" alt="Sana Fabrics" className="logo-img" onError={(e) => { e.target.style.display = 'none'; e.target.nextSibling.style.display = 'block' }} />
           <span className="logo-text" style={{ display: 'none' }}>Sana Fabrics</span>
         </Link>
 
